@@ -1,0 +1,9 @@
+<div style="font-family: sans-serif; padding: 20px;">
+    <h2>Connected Users (Firebase)</h2>
+    <ul>
+        {% for user in users %}
+        <li><strong>{{ user.username }}</strong> - {{ user.email }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Back to Home</a>
+</div>
